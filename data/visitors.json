@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "days": 90,
- "total": 304,
+ "total": 305,
  "countries": [
   {
    "c": "CA",
@@ -91,6 +91,11 @@
   {
    "c": "GB",
    "n": "United Kingdom",
+   "v": 1
+  },
+  {
+   "c": "HK",
+   "n": "Hong Kong",
    "v": 1
   },
   {
