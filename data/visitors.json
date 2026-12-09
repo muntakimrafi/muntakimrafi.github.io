@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "days": 90,
- "total": 305,
+ "total": 311,
  "countries": [
   {
    "c": "CA",
    "n": "Canada",
-   "v": 216
+   "v": 222
   },
   {
    "c": "US",
