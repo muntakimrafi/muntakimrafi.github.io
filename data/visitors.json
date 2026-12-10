@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "days": 90,
- "total": 311,
+ "total": 313,
  "countries": [
   {
    "c": "CA",
@@ -11,7 +11,7 @@
   {
    "c": "US",
    "n": "United States",
-   "v": 40
+   "v": 41
   },
   {
    "c": "BD",
@@ -64,6 +64,11 @@
    "v": 2
   },
   {
+   "c": "SG",
+   "n": "Singapore",
+   "v": 2
+  },
+  {
    "c": "TR",
    "n": "Turkey",
    "v": 2
@@ -106,11 +111,6 @@
   {
    "c": "NG",
    "n": "Nigeria",
-   "v": 1
-  },
-  {
-   "c": "SG",
-   "n": "Singapore",
    "v": 1
   },
   {
