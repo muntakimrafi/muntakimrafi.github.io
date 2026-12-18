@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "days": 90,
- "total": 330,
+ "total": 346,
  "countries": [
   {
    "c": "CA",
    "n": "Canada",
-   "v": 235
+   "v": 242
   },
   {
    "c": "US",
    "n": "United States",
-   "v": 41
+   "v": 42
+  },
+  {
+   "c": "DE",
+   "n": "Germany",
+   "v": 15
   },
   {
    "c": "BD",
    "n": "Bangladesh",
    "v": 11
-  },
-  {
-   "c": "DE",
-   "n": "Germany",
-   "v": 7
   },
   {
    "c": "SG",
