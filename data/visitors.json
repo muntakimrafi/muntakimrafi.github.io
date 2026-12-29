@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "days": 90,
- "total": 358,
+ "total": 359,
  "countries": [
   {
    "c": "CA",
@@ -74,6 +74,11 @@
    "v": 2
   },
   {
+   "c": "KR",
+   "n": "South Korea",
+   "v": 2
+  },
+  {
    "c": "TR",
    "n": "Turkey",
    "v": 2
@@ -101,11 +106,6 @@
   {
    "c": "GB",
    "n": "United Kingdom",
-   "v": 1
-  },
-  {
-   "c": "KR",
-   "n": "South Korea",
    "v": 1
   },
   {
