@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": 90,
- "total": 359,
+ "total": 334,
  "countries": [
   {
    "c": "CA",
    "n": "Canada",
-   "v": 245
+   "v": 225
   },
   {
    "c": "US",
    "n": "United States",
-   "v": 44
+   "v": 45
   },
   {
    "c": "DE",
@@ -26,7 +26,7 @@
   {
    "c": "SG",
    "n": "Singapore",
-   "v": 6
+   "v": 7
   },
   {
    "c": "BE",
@@ -44,18 +44,8 @@
    "v": 2
   },
   {
-   "c": "DK",
-   "n": "Denmark",
-   "v": 2
-  },
-  {
    "c": "HK",
    "n": "Hong Kong",
-   "v": 2
-  },
-  {
-   "c": "IL",
-   "n": "Israel",
    "v": 2
   },
   {
@@ -69,11 +59,6 @@
    "v": 2
   },
   {
-   "c": "KE",
-   "n": "Kenya",
-   "v": 2
-  },
-  {
    "c": "KR",
    "n": "South Korea",
    "v": 2
@@ -82,11 +67,6 @@
    "c": "TR",
    "n": "Turkey",
    "v": 2
-  },
-  {
-   "c": "AL",
-   "n": "Albania",
-   "v": 1
   },
   {
    "c": "AR",
