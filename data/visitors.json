@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": 90,
- "total": 321,
+ "total": 313,
  "countries": [
   {
    "c": "CA",
    "n": "Canada",
-   "v": 214
+   "v": 205
   },
   {
    "c": "US",
    "n": "United States",
-   "v": 45
+   "v": 46
   },
   {
    "c": "DE",
